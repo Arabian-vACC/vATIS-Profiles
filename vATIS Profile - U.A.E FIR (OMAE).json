@@ -2,7 +2,7 @@
   "name": "U.A.E (OMAE) 30 NOV 2026",
   "id": "8e9d6303-fbc3-4360-b193-31517ed758c9",
   "updateUrl": "https://raw.githubusercontent.com/Arabian-vACC/vATIS-Profiles/refs/heads/main/vATIS%20Profile%20-%20U.A.E%20FIR%20(OMAE).json",
-  "updateSerial": 2026113002,
+  "updateSerial": 2026113003,
   "stations": [
     {
       "id": "391a0ce0-0599-4240-a2dc-83bd493bd4fe",
@@ -1971,7 +1971,7 @@
           "id": "7254f3d9-be0d-4f77-b5c0-4a754f323463",
           "ordinal": 1,
           "name": "12L | DEP",
-          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nMNM RWY OCCUPANCY REQUIRED.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -1986,7 +1986,7 @@
           "id": "ff60aa58-f82e-42fc-a17a-52fcf8280d7f",
           "ordinal": 2,
           "name": "12R | DEP",
-          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nMNM RWY OCCUPANCY REQUIRED.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2001,7 +2001,7 @@
           "id": "fc65ef36-d538-4362-81d4-15faff6c5216",
           "ordinal": 2,
           "name": "30L | DEP",
-          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nMNM RWY OCCUPANCY REQUIRED.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2018,7 +2018,7 @@
           "name": "30R | DEP",
           "airportConditions": "",
           "notams": "",
-          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nMNM RWY OCCUPANCY REQUIRED.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2089,58 +2089,78 @@
       ],
       "airportConditionDefinitions": [
         {
-          "text": "LVO ENFORCED.",
+          "text": "ADZ ACFT TYPE ON FST CTC.",
           "ordinal": 1,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "A-CDM IN USE.",
+          "text": "PILOTS MUST REPORT READY FOR START ON DELIVERY 120. 35.",
           "ordinal": 2,
           "enabled": false
         },
         {
-          "text": "PILOTS MUST REPORT READY FOR START ON DELIVERY 120. 35.",
+          "text": "DURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.",
           "ordinal": 3,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "DXB VFR FREQ 126. 775.",
+          "text": "DEPARTURES MUST REMAIN ON TOWER FREQ AFTER TAKEOFF.",
           "ordinal": 4,
           "enabled": false
         },
         {
-          "text": "DEPARTURES MUST REMAIN ON TOWER FREQ AFTER TAKEOFF.",
+          "text": "MNM RWY OCCUPANCY REQUIRED.",
           "ordinal": 5,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "FLOW CONTROL IN FORCE.",
+          "text": "ACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.",
           "ordinal": 6,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "SINGLE RWY OPS.",
+          "text": "DXB VFR FREQ 126. 775.",
           "ordinal": 7,
           "enabled": false
         },
         {
-          "text": "SIMULTANEOUS RWY OPS IN USE.",
+          "text": "LVO ENFORCED.",
           "ordinal": 8,
           "enabled": false
         },
         {
-          "text": "TAILWINDS UP TO 10 KT REP.",
+          "text": "A-CDM IN USE.",
           "ordinal": 9,
           "enabled": false
         },
         {
-          "text": "FOLLOW THE GREENS IN USE.",
+          "text": "FLOW CONTROL IN FORCE.",
           "ordinal": 10,
           "enabled": false
         },
         {
-          "text": "CAUTION BIRD ACT IN THE VICINITY OF AERODROME.",
+          "text": "SINGLE RWY OPS.",
           "ordinal": 11,
+          "enabled": false
+        },
+        {
+          "text": "SIMULTANEOUS RWY OPS IN USE.",
+          "ordinal": 12,
+          "enabled": false
+        },
+        {
+          "text": "TAILWINDS UP TO 10 KT REP.",
+          "ordinal": 13,
+          "enabled": false
+        },
+        {
+          "text": "FOLLOW THE GREENS IN USE.",
+          "ordinal": 14,
+          "enabled": false
+        },
+        {
+          "text": "CAUTION BIRD ACT IN THE VICINITY OF AERODROME.",
+          "ordinal": 15,
           "enabled": false
         }
       ],
@@ -4134,7 +4154,7 @@
           "id": "304d88c6-a89b-4631-bff2-55a779f60651",
           "ordinal": 1,
           "name": "12L | ILS APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4143,7 +4163,7 @@
           "id": "676092e4-2fea-4cc3-8027-d1ad5c6b7a31",
           "ordinal": 2,
           "name": "12L | RNP APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4152,7 +4172,7 @@
           "id": "bad8520e-1d21-495c-844f-f6f03d41175a",
           "ordinal": 3,
           "name": "12R | ILS APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4161,7 +4181,7 @@
           "id": "58e877aa-e4af-4322-82a8-b26af7b4f232",
           "ordinal": 4,
           "name": "12R | RNP APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4170,7 +4190,7 @@
           "id": "e040b6ad-b90b-4dbc-a81d-c46fae98c15c",
           "ordinal": 5,
           "name": "30L | ILS APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4179,7 +4199,7 @@
           "id": "fc1dddc8-1d1f-429e-bd35-713dabb810f7",
           "ordinal": 5,
           "name": "30L | RNP APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4188,7 +4208,7 @@
           "id": "af4fb151-c90b-470f-8238-e2412de8d5f9",
           "ordinal": 7,
           "name": "30R | ILS APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4197,7 +4217,7 @@
           "id": "123d4deb-4c56-40f9-b263-1eb789fe55ef",
           "ordinal": 8,
           "name": "30R | RNP APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4262,38 +4282,58 @@
       ],
       "airportConditionDefinitions": [
         {
-          "text": "LVO ENFORCED.",
+          "text": "ADZ ACFT TYPE ON FST CTC.",
           "ordinal": 1,
-          "enabled": false
+          "enabled": true
+        },
+        {
+          "text": "ACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.",
+          "ordinal": 2,
+          "enabled": true
         },
         {
           "text": "DXB VFR FREQ 126. 775.",
-          "ordinal": 2,
-          "enabled": false
-        },
-        {
-          "text": "SINGLE RWY OPS.",
           "ordinal": 3,
           "enabled": false
         },
         {
-          "text": "SIMULTANEOUS RWY OPS IN USE.",
+          "text": "SQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.",
           "ordinal": 4,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "TAILWINDS UP TO 10 KT REP.",
+          "text": "MNM RWY OCCUPANCY REQUIRED.",
           "ordinal": 5,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "FOLLOW THE GREENS IN USE.",
+          "text": "LVO ENFORCED.",
           "ordinal": 6,
           "enabled": false
         },
         {
-          "text": "CAUTION BIRD ACT IN THE VICINITY OF AERODROME.",
+          "text": "SINGLE RWY OPS.",
           "ordinal": 7,
+          "enabled": false
+        },
+        {
+          "text": "SIMULTANEOUS RWY OPS IN USE.",
+          "ordinal": 8,
+          "enabled": false
+        },
+        {
+          "text": "TAILWINDS UP TO 10 KT REP.",
+          "ordinal": 9,
+          "enabled": false
+        },
+        {
+          "text": "FOLLOW THE GREENS IN USE.",
+          "ordinal": 10,
+          "enabled": false
+        },
+        {
+          "text": "CAUTION BIRD ACT IN THE VICINITY OF AERODROME.",
+          "ordinal": 11,
           "enabled": false
         }
       ],
@@ -6287,7 +6327,7 @@
           "id": "f419058c-6def-4ada-9542-de994dfa3e1a",
           "ordinal": 1,
           "name": "12L | SRO | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6302,7 +6342,7 @@
           "id": "25b6b750-6cfd-4fa5-8c94-841359166aa1",
           "ordinal": 2,
           "name": "12L | SRO | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6317,7 +6357,7 @@
           "id": "21e13042-ddf5-4175-8195-8c736d45f9ae",
           "ordinal": 3,
           "name": "12R | SRO | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6332,7 +6372,7 @@
           "id": "3e2e50dc-cbb9-4932-b9de-d086a7248596",
           "ordinal": 3,
           "name": "12R | SRO | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6347,7 +6387,7 @@
           "id": "1050ee08-a304-4e5c-af69-2a24f37d7cb9",
           "ordinal": 5,
           "name": "DEP 12R | ARR 12L | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6362,7 +6402,7 @@
           "id": "d0add55f-03b2-4c65-a076-fd40e6240087",
           "ordinal": 6,
           "name": "DEP 12R | ARR 12L | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6377,7 +6417,7 @@
           "id": "f6199552-af40-4206-a41e-8f55279627ce",
           "ordinal": 7,
           "name": "30L | SRO | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6392,7 +6432,7 @@
           "id": "7d49b6f6-ba99-4f89-8586-75cdd8531a25",
           "ordinal": 8,
           "name": "30L | SRO | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6407,7 +6447,7 @@
           "id": "fbf6a231-57fe-43fb-87c7-5365aff58b89",
           "ordinal": 9,
           "name": "30R | SRO | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6422,7 +6462,7 @@
           "id": "5c25e310-827c-4f13-9a76-9fba8c5090f5",
           "ordinal": 10,
           "name": "30R | SRO | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6437,7 +6477,7 @@
           "id": "67825f40-6b67-458e-9bec-c0ac4011d87c",
           "ordinal": 11,
           "name": "DEP 30R | ARR 30L | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6452,7 +6492,7 @@
           "id": "0b21457f-f3da-412b-bcdc-67aa9b476e9d",
           "ordinal": 12,
           "name": "DEP 30R | ARR 30L | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nADZ ACFT TYPE ON FST CTC.\r\nDURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.\r\nACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.\r\nSQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.\r\nMNM RWY OCCUPANCY REQUIRED.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6523,19 +6563,19 @@
       ],
       "airportConditionDefinitions": [
         {
-          "text": "LVO ENFORCED.",
+          "text": "ADZ ACFT TYPE ON FST CTC.",
           "ordinal": 1,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "A-CDM IN USE.",
+          "text": "PILOTS MUST REPORT READY FOR START ON DELIVERY 120. 35.",
           "ordinal": 2,
           "enabled": false
         },
         {
-          "text": "PILOTS MUST REPORT READY FOR START ON DELIVERY 120. 35.",
+          "text": "DURING PUSHBACK AND TAXI SQUAWK ASSIGNED TRANSPONDER CODE.",
           "ordinal": 3,
-          "enabled": false
+          "enabled": true
         },
         {
           "text": "DEPARTURES MUST REMAIN ON TOWER FREQ AFTER TAKEOFF.",
@@ -6543,38 +6583,63 @@
           "enabled": false
         },
         {
-          "text": "DXB VFR FREQ 126. 775.",
+          "text": "ACFT ON TWY M AND N ARE NOT PERMITTED TO TAXI BEHIND ACFT HLDG AT ANY RWY HLDG POINT.",
           "ordinal": 5,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "FLOW CONTROL IN FORCE.",
+          "text": "DXB VFR FREQ 126. 775.",
           "ordinal": 6,
           "enabled": false
         },
         {
-          "text": "SINGLE RWY OPS.",
+          "text": "SQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.",
           "ordinal": 7,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "SIMULTANEOUS RWY OPS IN USE.",
+          "text": "MNM RWY OCCUPANCY REQUIRED.",
           "ordinal": 8,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "TAILWINDS UP TO 10 KT REP.",
+          "text": "LVO ENFORCED.",
           "ordinal": 9,
           "enabled": false
         },
         {
-          "text": "FOLLOW THE GREENS IN USE.",
+          "text": "A-CDM IN USE.",
           "ordinal": 10,
           "enabled": false
         },
         {
-          "text": "CAUTION BIRD ACT IN THE VICINITY OF AERODROME.",
+          "text": "FLOW CONTROL IN FORCE.",
           "ordinal": 11,
+          "enabled": false
+        },
+        {
+          "text": "SINGLE RWY OPS.",
+          "ordinal": 12,
+          "enabled": false
+        },
+        {
+          "text": "SIMULTANEOUS RWY OPS IN USE.",
+          "ordinal": 13,
+          "enabled": false
+        },
+        {
+          "text": "TAILWINDS UP TO 10 KT REP.",
+          "ordinal": 14,
+          "enabled": false
+        },
+        {
+          "text": "FOLLOW THE GREENS IN USE.",
+          "ordinal": 15,
+          "enabled": false
+        },
+        {
+          "text": "CAUTION BIRD ACT IN THE VICINITY OF AERODROME.",
+          "ordinal": 16,
           "enabled": false
         }
       ],
@@ -10739,7 +10804,7 @@
           "id": "0340fea6-24c8-43e6-8a30-ff8e5f1e435e",
           "ordinal": 1,
           "name": "13L | ILS APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 13L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 13L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10748,7 +10813,7 @@
           "id": "77c63a04-192b-4431-9b91-374954e317c3",
           "ordinal": 2,
           "name": "13L | RNP Z APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 13L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 13L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10757,7 +10822,7 @@
           "id": "051b1f45-6f1c-4043-b09d-d9dd31f70e4c",
           "ordinal": 3,
           "name": "13L | RNP Y APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 13L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 13L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10766,7 +10831,7 @@
           "id": "e24cc07a-1869-4603-aa83-3044f4e81555",
           "ordinal": 4,
           "name": "13R | ILS APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10775,7 +10840,7 @@
           "id": "5c97008e-6034-47cc-99d8-3988283619ce",
           "ordinal": 5,
           "name": "13R | RNP Z APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10784,7 +10849,7 @@
           "id": "dfcc54dd-bc97-41fb-808d-1cd53c36dcf0",
           "ordinal": 6,
           "name": "13R | RNP Y APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10793,7 +10858,7 @@
           "id": "210c4e45-fb35-4223-8b84-77949d870591",
           "ordinal": 6,
           "name": "13R | VOR APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nVOR APP / LDG 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nVOR APP / LDG 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10802,7 +10867,7 @@
           "id": "ddb6809c-7a6e-479b-8b9f-c040bb9be85b",
           "ordinal": 8,
           "name": "13L/R | ILS APCH | SOIR",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 13L 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPARALLEL RWY OPERATION IN PROGRESS\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 13L 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPARALLEL RWY OPERATION IN PROGRESS\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10811,7 +10876,7 @@
           "id": "3b245340-e902-48ef-a40b-ec8aa14fc1e8",
           "ordinal": 9,
           "name": "31L | ILS APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10820,7 +10885,7 @@
           "id": "2059ef1b-5f82-40ec-b758-d4d10e35c4a3",
           "ordinal": 10,
           "name": "31L | RNP Z APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10829,7 +10894,7 @@
           "id": "4b417f84-339f-4fc7-88d9-4d2b71d9dd88",
           "ordinal": 11,
           "name": "31L | RNP Y APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10838,7 +10903,7 @@
           "id": "f10daa32-c717-4087-ac48-7bef78caad0c",
           "ordinal": 12,
           "name": "31L | VOR APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nVOR APP / LDG 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nVOR APP / LDG 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10847,7 +10912,7 @@
           "id": "b42aec6a-cb31-4385-80e1-e582e42829df",
           "ordinal": 13,
           "name": "31R | ILS APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 31R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 31R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10856,7 +10921,7 @@
           "id": "6334b8b6-b55b-4bf2-92bd-9b8ee3e6bd8d",
           "ordinal": 14,
           "name": "31R | RNP Z APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 31R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 31R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10865,7 +10930,7 @@
           "id": "a2f071ac-9225-45fe-b29b-db5839bc8836",
           "ordinal": 15,
           "name": "31R | RNP Y APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 31R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 31R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10874,7 +10939,7 @@
           "id": "1ce4007a-a01a-447b-b5ed-de83bc773004",
           "ordinal": 16,
           "name": "31L/R | ILS APCH | SOIR",
-          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 31R 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPARALLEL RWY OPERATION IN PROGRESS\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 31R 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPARALLEL RWY OPERATION IN PROGRESS\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -10969,33 +11034,43 @@
       ],
       "airportConditionDefinitions": [
         {
-          "text": "LVO ENFORCED.",
+          "text": "ABU DHABI APCH FREQ IS 1 2 4 . 4",
           "ordinal": 1,
           "enabled": false
         },
         {
-          "text": "PARALLEL RWY OPERATION IN PROGRESS",
+          "text": "MINIMIZE RWY OCCUPANCY TIMES",
           "ordinal": 2,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "INDEPENDENT PARALLEL DEPARTURES IN PROGRESS",
+          "text": "AFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING",
           "ordinal": 3,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "PARALLEL APPROACHES IN PROGRESS",
+          "text": "LVO ENFORCED.",
           "ordinal": 4,
           "enabled": false
         },
         {
-          "text": "LOW VIS PROCEDURES IN OPERATION",
+          "text": "PARALLEL RWY OPERATION IN PROGRESS",
           "ordinal": 5,
           "enabled": false
         },
         {
-          "text": "ABU DHABI APCH FREQ IS 1 2 4 . 4",
+          "text": "INDEPENDENT PARALLEL DEPARTURES IN PROGRESS",
           "ordinal": 6,
+          "enabled": false
+        },
+        {
+          "text": "PARALLEL APPROACHES IN PROGRESS",
+          "ordinal": 7,
+          "enabled": false
+        },
+        {
+          "text": "LOW VIS PROCEDURES IN OPERATION",
+          "ordinal": 8,
           "enabled": false
         }
       ],
@@ -12994,7 +13069,7 @@
           "id": "5fb629f8-4d9f-4b4d-9868-02d55f951426",
           "ordinal": 1,
           "name": "DEP 13R | ARR 13L | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 13L\r\n/ TKF 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 13L\r\n/ TKF 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -13003,7 +13078,7 @@
           "id": "cf671305-cb8a-4ca5-a800-986955e78ef0",
           "ordinal": 2,
           "name": "DEP 13R | ARR 13L | RNP Z APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 13L\r\n/ TKF 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 13L\r\n/ TKF 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -13012,7 +13087,7 @@
           "id": "594a43ca-dfb2-43ac-a995-11b007487209",
           "ordinal": 3,
           "name": "DEP 13R | ARR 13L | RNP Y APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 13L\r\n/ TKF 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 13L\r\n/ TKF 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -13021,7 +13096,7 @@
           "id": "cf91aefa-315a-4abc-8c75-0019d98351a0",
           "ordinal": 4,
           "name": "13L/R | ILS APCH | SOIR",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 13L 13R\r\n/ TKF 13L 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPARALLEL RWY OPERATION IN PROGRESS\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 13L 13R\r\n/ TKF 13L 13R\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPARALLEL RWY OPERATION IN PROGRESS\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -13030,7 +13105,7 @@
           "id": "80a15787-bbc2-4dc9-baf3-e6a6da00b4b1",
           "ordinal": 5,
           "name": "DEP 31L | ARR 31R | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 31R\r\n/ TKF 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 31R\r\n/ TKF 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -13039,7 +13114,7 @@
           "id": "b16cc28f-375b-4321-bc40-97652e7f7c47",
           "ordinal": 6,
           "name": "DEP 31L | ARR 31R | RNP Z APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 31R\r\n/ TKF 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Z APP / LDG 31R\r\n/ TKF 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -13048,7 +13123,7 @@
           "id": "bc7a7d97-2e8f-4e79-9ea7-f8b2c2474601",
           "ordinal": 6,
           "name": "DEP 31L | ARR 31R | RNP Y APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 31R\r\n/ TKF 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nRNP Y APP / LDG 31R\r\n/ TKF 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -13057,7 +13132,7 @@
           "id": "91bd0a3f-4762-4392-b947-6fb6abc19085",
           "ordinal": 8,
           "name": "31L/R | ILS APCH | SOIR",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 31R 31L\r\n/ TKF 31R 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPARALLEL RWY OPERATION IN PROGRESS\r\n[ARPT_COND]\r\nMINIMIZE RWY OCCUPANCY TIMES\r\nAFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR [ATIS_CODE]\r\n[TIME]\r\nILS APP / LDG 31R 31L\r\n/ TKF 31R 31L\r\nWIND [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPARALLEL RWY OPERATION IN PROGRESS\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -13152,53 +13227,58 @@
       ],
       "airportConditionDefinitions": [
         {
-          "text": "A-CDM IN USE.",
+          "text": "ABU DHABI APCH FREQ IS 1 2 4 . 4",
           "ordinal": 1,
           "enabled": false
         },
         {
-          "text": "LVO ENFORCED.",
+          "text": "MINIMIZE RWY OCCUPANCY TIMES",
           "ordinal": 2,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "CONTACT CLR DELIVERY WHEN READY FOR PUSH AND START ON FREQ 1 2 5 . 1",
+          "text": "AFT RECEIVING TAXI INSTRUCTIONS FROM ATC WHEN VACATING RWY PILOTS SHALL CONTINUE TAXIING WITHOUT DELAY TO THE CLR LIMIT WITHOUT STOPPING",
           "ordinal": 3,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "PARALLEL RWY OPERATION IN PROGRESS",
+          "text": "A-CDM IN USE.",
           "ordinal": 4,
           "enabled": false
         },
         {
-          "text": "INDEPENDENT PARALLEL DEPARTURES IN PROGRESS",
+          "text": "LVO ENFORCED.",
           "ordinal": 5,
           "enabled": false
         },
         {
-          "text": "PARALLEL APPROACHES IN PROGRESS",
+          "text": "CONTACT CLR DELIVERY WHEN READY FOR PUSH AND START ON FREQ 1 2 5 . 1",
           "ordinal": 6,
           "enabled": false
         },
         {
-          "text": "LOW VIS PROCEDURES IN OPERATION",
+          "text": "PARALLEL RWY OPERATION IN PROGRESS",
           "ordinal": 7,
           "enabled": false
         },
         {
-          "text": "ABU DHABI APCH FREQ IS 1 2 4 . 4",
+          "text": "INDEPENDENT PARALLEL DEPARTURES IN PROGRESS",
           "ordinal": 8,
           "enabled": false
         },
         {
-          "text": "MINIMIZE RWY OCCUPANCY TIMES",
+          "text": "PARALLEL APPROACHES IN PROGRESS",
           "ordinal": 9,
           "enabled": false
         },
         {
-          "text": "INFORM ATC ON 1 2 5 . 1 IF NOT PBN RNAV 1 GNSS EQUIPPED",
+          "text": "LOW VIS PROCEDURES IN OPERATION",
           "ordinal": 10,
+          "enabled": false
+        },
+        {
+          "text": "INFORM ATC ON 1 2 5 . 1 IF NOT PBN RNAV 1 GNSS EQUIPPED",
+          "ordinal": 11,
           "enabled": false
         }
       ],
@@ -23328,7 +23408,7 @@
         {
           "id": "454f5cba-3f4c-4257-865e-5c2ce3242006",
           "name": "DEP 11R | ARR 29L",
-          "template": "[FACILITY] ARPT ATIS INFORMATION [ATIS_CODE]. TIME [TIME]. LANDING RWY 29L. BACKTRACK AND DEP RWY 11R. RWY 11L/29R CLOSED. MET REPORT [FULL_WX_STRING] [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "[FACILITY] ARPT ATIS INFORMATION [ATIS_CODE]. TIME [TIME]. LANDING RWY 29L. BACKTRACK AND DEP RWY 11R. MET REPORT [FULL_WX_STRING] [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -23382,7 +23462,13 @@
         }
       ],
       "airportConditionDefinitions": [],
-      "notamDefinitions": []
+      "notamDefinitions": [
+        {
+          "text": "RWY 11L/29R CLOSED.",
+          "ordinal": 1,
+          "enabled": true
+        }
+      ]
     },
     {
       "id": "2a3915f2-3e91-434e-a38f-1a99e8e8657a",
@@ -25306,7 +25392,7 @@
           "id": "5dc129dc-21b4-495a-8b1a-883795ffe019",
           "ordinal": 0,
           "name": "09 | ILS",
-          "template": "MINHAD AIR BASE ATIS INFORMATION [ATIS_CODE]. [FULL_WX_STRING] RUNWAY 09 IN USE. [NOTAMS] [CLOSING]",
+          "template": "MINHAD AIR BASE ATIS INFORMATION [ATIS_CODE]. [FULL_WX_STRING] RUNWAY 09 IN USE. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -25315,7 +25401,7 @@
           "id": "c7be39e4-35db-4009-8617-e19675510a5c",
           "ordinal": 1,
           "name": "27 | ILS",
-          "template": "MINHAD AIR BASE ATIS INFORMATION [ATIS_CODE]. [FULL_WX_STRING] RUNWAY 27 IN USE. [NOTAMS] [CLOSING]",
+          "template": "MINHAD AIR BASE ATIS INFORMATION [ATIS_CODE]. [FULL_WX_STRING] RUNWAY 27 IN USE. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -27273,7 +27359,7 @@
           "id": "355e3a52-324a-4585-964a-259976e83de4",
           "ordinal": 0,
           "name": "13L/R | ILS",
-          "template": "AL DHAFRA AIR BASE ATIS INFORMATION [ATIS_CODE]. [FULL_WX_STRING] RUNWAY 13L AND 13R IN USE. [NOTAMS] [CLOSING]",
+          "template": "AL DHAFRA AIR BASE ATIS INFORMATION [ATIS_CODE]. [FULL_WX_STRING] RUNWAY 13L AND 13R IN USE. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -27282,7 +27368,7 @@
           "id": "cb031fcc-77cb-4d6e-86fd-74114f0f5483",
           "ordinal": 1,
           "name": "31L/R | ILS",
-          "template": "AL DHAFRA AIR BASE ATIS INFORMATION [ATIS_CODE]. [FULL_WX_STRING] RUNWAY 31L AND 31R IN USE. [NOTAMS] [CLOSING]",
+          "template": "AL DHAFRA AIR BASE ATIS INFORMATION [ATIS_CODE]. [FULL_WX_STRING] RUNWAY 31L AND 31R IN USE. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
