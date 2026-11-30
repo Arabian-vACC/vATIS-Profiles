@@ -1,8 +1,8 @@
 {
-  "name": "Muscat (OOMM) 14 APR 2025",
+  "name": "Muscat (OOMM) 30 NOV 2026",
   "id": "6ae8788b-434e-4196-bd38-083a8bdb5f41",
   "updateUrl": "https://raw.githubusercontent.com/Arabian-vACC/vATIS-Profiles/refs/heads/main/vATIS%20Profile%20-%20Muscat%20FIR%20(OOMM).json",
-  "updateSerial": 2025041501,
+  "updateSerial": 2026113003,
   "stations": [
     {
       "id": "c3e4dd5d-9e0a-407a-b8fe-b3545b36e798",
@@ -1901,7 +1901,7 @@
           "id": "cfdc9e4f-c0bf-42b4-a66e-f28af305417c",
           "ordinal": 1,
           "name": "08L | ILS APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 08L. RNP 08R AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 08L. RNP 08R AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -1910,7 +1910,7 @@
           "id": "021a927b-79e3-4034-af59-54169a1a3e0d",
           "ordinal": 2,
           "name": "08L | RNP APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 08L. RNP 08R AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 08L. RNP 08R AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -1919,7 +1919,7 @@
           "id": "28a2a171-bc27-4320-a760-2d4cf01cad68",
           "ordinal": 2,
           "name": "08L | VOR APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 08L. RNP 08R AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 08L. RNP 08R AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -1928,7 +1928,7 @@
           "id": "45414cc6-cd57-479b-9b3f-6288a927ac64",
           "ordinal": 4,
           "name": "26R | ILS APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 26R. RNP 26L AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 26R. RNP 26L AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -1937,7 +1937,7 @@
           "id": "307d414c-e04f-463f-9402-dc797f37dbdd",
           "ordinal": 5,
           "name": "26R | RNP APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 26R. RNP 26L AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 26R. RNP 26L AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -1946,7 +1946,7 @@
           "id": "dbef37c2-b59b-44fe-966c-60bbadbabfcc",
           "ordinal": 6,
           "name": "26R | VOR APCH",
-          "template": "",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 26R. RNP 26L AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -1955,7 +1955,7 @@
           "id": "f1c3e0a2-4d5b-4e7f-8c6b-9f1e2d3a4b5c",
           "ordinal": 7,
           "name": "08R | ILS APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 08R. RNP 08R AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 08R. RNP 08L AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -1964,7 +1964,7 @@
           "id": "e1f2d3c4-5b6a-7e8f-9a0b-1c2d3e4f5a6b",
           "ordinal": 8,
           "name": "08R | RNP APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 08R. RNP 08L AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 08R. RNP 08L AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -1973,7 +1973,7 @@
           "id": "f1c3e0a2-4d5b-4e7f-8c6b-9f1e2d3a4b5c",
           "ordinal": 9,
           "name": "08R | VOR APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 08R. RNP 08L AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 08R. RNP 08L AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -1982,7 +1982,7 @@
           "id": "45414cc6-cd57-479b-9b3f-6288a927ac64",
           "ordinal": 10,
           "name": "26L | ILS APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 26L. RNP 26R AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 26L. RNP 26R AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -1991,7 +1991,7 @@
           "id": "307d414c-e04f-463f-9402-dc797f37dbdd",
           "ordinal": 11,
           "name": "26L | RNP APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 26L. RNP 26R AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 26L. RNP 26R AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -2000,7 +2000,7 @@
           "id": "dbef37c2-b59b-44fe-966c-60bbadbabfcc",
           "ordinal": 12,
           "name": "26L | VOR APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 26L. RNP 26R AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 26L. RNP 26R AVAILABLE ON REQUEST. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -2030,8 +2030,18 @@
       ],
       "airportConditionDefinitions": [
         {
-          "text": "LVO ENFORCED.",
+          "text": "ADVS ACFT TYPE ON FIRST CONTACT.",
           "ordinal": 1,
+          "enabled": true
+        },
+        {
+          "text": "DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE.",
+          "ordinal": 2,
+          "enabled": true
+        },
+        {
+          "text": "LVO ENFORCED.",
+          "ordinal": 3,
           "enabled": false
         }
       ],
@@ -3935,7 +3945,7 @@
           "id": "595d0014-f352-4e1b-9f2b-7a64a3268fc1",
           "ordinal": 1,
           "name": "07 | ILS APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 07. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 07. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -3944,7 +3954,7 @@
           "id": "77062241-9c75-4267-ae2b-66f3af075a96",
           "ordinal": 2,
           "name": "07 | RNP APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 07. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 07. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -3953,7 +3963,7 @@
           "id": "57dc6942-b7ff-4541-9b35-d2e188d15703",
           "ordinal": 3,
           "name": "07 | VOR APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 07. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 07. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -3962,7 +3972,7 @@
           "id": "7c375fed-4c49-4c96-90e3-4f2a7ef13175",
           "ordinal": 4,
           "name": "25 | ILS APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 25. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP ILS APP. LDG DEP RWY 25. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -3971,7 +3981,7 @@
           "id": "6f72907c-bd72-44b3-b7e4-1019226c4803",
           "ordinal": 5,
           "name": "25 | RNP APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 25. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP RNP APP. LDG DEP RWY 25. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -3980,7 +3990,7 @@
           "id": "cc78444b-f702-4533-b80f-c2b9d03d9996",
           "ordinal": 6,
           "name": "25 | VOR APCH",
-          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 25. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 25. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4010,8 +4020,18 @@
       ],
       "airportConditionDefinitions": [
         {
-          "text": "LVO ENFORCED.",
+          "text": "ADVS ACFT TYPE ON FIRST CONTACT.",
           "ordinal": 1,
+          "enabled": true
+        },
+        {
+          "text": "DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE.",
+          "ordinal": 2,
+          "enabled": true
+        },
+        {
+          "text": "LVO ENFORCED.",
+          "ordinal": 3,
           "enabled": false
         }
       ],
