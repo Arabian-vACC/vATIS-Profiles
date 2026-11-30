@@ -1,8 +1,8 @@
 {
-  "name": "Muscat (OOMM) 14 APR 2025",
+  "name": "Muscat (OOMM) 30 NOV 2026",
   "id": "6ae8788b-434e-4196-bd38-083a8bdb5f41",
   "updateUrl": "https://raw.githubusercontent.com/Arabian-vACC/vATIS-Profiles/refs/heads/main/vATIS%20Profile%20-%20Muscat%20FIR%20(OOMM).json",
-  "updateSerial": 2025041501,
+  "updateSerial": 2026113001,
   "stations": [
     {
       "id": "c3e4dd5d-9e0a-407a-b8fe-b3545b36e798",
@@ -1946,7 +1946,7 @@
           "id": "dbef37c2-b59b-44fe-966c-60bbadbabfcc",
           "ordinal": 6,
           "name": "26R | VOR APCH",
-          "template": "",
+          "template": "THIS IS [FACILITY] ATIS INFORMATION [ATIS_CODE] AT TIME [TIME]. EXP VOR APP. LDG DEP RWY 26R. RNP 26L AVAILABLE ON REQUEST. [FULL_WX_STRING]. ADVS ACFT TYPE ON FIRST CONTACT. DURG PUSHBACK AND TAXI SQUAWK ASSIGNED XPDR CODE. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
