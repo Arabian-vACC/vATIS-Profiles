@@ -2,7 +2,7 @@
   "name": "U.A.E (OMAE) 30 NOV 2026",
   "id": "8e9d6303-fbc3-4360-b193-31517ed758c9",
   "updateUrl": "https://raw.githubusercontent.com/Arabian-vACC/vATIS-Profiles/refs/heads/main/vATIS%20Profile%20-%20U.A.E%20FIR%20(OMAE).json",
-  "updateSerial": 2026113003,
+  "updateSerial": 2026113004,
   "stations": [
     {
       "id": "391a0ce0-0599-4240-a2dc-83bd493bd4fe",
@@ -17,7 +17,7 @@
       "atisFormat": {
         "observationTime": {
           "template": {
-            "text": "{time}Z",
+            "text": "{time}",
             "voice": "{time} ZULU {special}"
           }
         },
@@ -29,25 +29,25 @@
           },
           "standard": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd}"
             }
           },
           "standardGust": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd} GUSTS {wind_gust}"
             }
           },
           "variable": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd}"
             }
           },
           "variableGust": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd} GUSTS {wind_gust}"
             }
           },
@@ -79,9 +79,10 @@
           "includeVisibilitySuffix": true,
           "metersCutoff": 5000,
           "template": {
-            "text": "VIS {visibility}",
+            "text": "VIS {visibility}.",
             "voice": "VISIBILITY {visibility}"
-          }
+          },
+          "cavokText": "VIS CAVOK."
         },
         "runwayVisualRange": {
           "neutralTendency": "Neutral",
@@ -1840,9 +1841,9 @@
             "OVC"
           ],
           "convertToMetric": false,
-          "isAltitudeInHundreds": false,
+          "isAltitudeInHundreds": true,
           "undeterminedLayerAltitude": {
-            "text": "undetermined",
+            "text": "NOT AVBL",
             "voice": "undetermined"
           },
           "automaticCbDetection": {
@@ -1851,23 +1852,23 @@
           },
           "types": {
             "FEW": {
-              "text": "FEW{altitude}",
+              "text": "CLD FEW {altitude} FT",
               "voice": "few clouds at {altitude}"
             },
             "SCT": {
-              "text": "SCT{altitude}{convective}",
+              "text": "CLD SCT {altitude} FT{convective}",
               "voice": "{altitude} scattered {convective}"
             },
             "BKN": {
-              "text": "BKN{altitude}{convective}",
+              "text": "CLD BKN {altitude} FT{convective}",
               "voice": "{altitude} broken {convective}"
             },
             "OVC": {
-              "text": "OVC{altitude}{convective}",
+              "text": "CLD OVC {altitude} FT{convective}",
               "voice": "{altitude} overcast {convective}"
             },
             "VV": {
-              "text": "VV{altitude}",
+              "text": "VV {altitude}",
               "voice": "indefinite ceiling {altitude}"
             },
             "NSC": {
@@ -1892,7 +1893,7 @@
             "TCU": "towering cumulus"
           },
           "template": {
-            "text": "{clouds}",
+            "text": "{clouds}.",
             "voice": "{clouds}"
           }
         },
@@ -1900,7 +1901,7 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "T {temp}",
+            "text": "T {temp}.",
             "voice": "TEMPERATURE {temp}"
           }
         },
@@ -1908,19 +1909,19 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "DP {dewpoint}",
+            "text": "DP {dewpoint}.",
             "voice": "DEWPOINT {dewpoint}"
           }
         },
         "altimeter": {
           "pronounceDecimal": false,
           "template": {
-            "text": "QNH {altimeter|hpa} HPA",
+            "text": "QNH {altimeter|hpa} HPA.",
             "voice": "QNH {altimeter|hpa}"
           }
         },
         "trend": {
-          "nosigText": "NOSIG",
+          "nosigText": "NOSIG.",
           "nosigVoice": "No Significant Changes",
           "becomingText": "BECMG",
           "becomingVoice": "Becoming",
@@ -1971,7 +1972,7 @@
           "id": "7254f3d9-be0d-4f77-b5c0-4a754f323463",
           "ordinal": 1,
           "name": "12L | DEP",
-          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -1986,7 +1987,7 @@
           "id": "ff60aa58-f82e-42fc-a17a-52fcf8280d7f",
           "ordinal": 2,
           "name": "12R | DEP",
-          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2001,7 +2002,7 @@
           "id": "fc65ef36-d538-4362-81d4-15faff6c5216",
           "ordinal": 2,
           "name": "30L | DEP",
-          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2018,7 +2019,7 @@
           "name": "30R | DEP",
           "airportConditions": "",
           "notams": "",
-          "template": "[FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -2085,6 +2086,26 @@
           "variableName": "OPS",
           "text": "OPS",
           "voice": "OPERATIONS"
+        },
+        {
+          "variableName": "Z",
+          "text": "Z",
+          "voice": ""
+        },
+        {
+          "variableName": "ARR",
+          "text": "ARR",
+          "voice": "ARRIVAL"
+        },
+        {
+          "variableName": "DEP",
+          "text": "DEP",
+          "voice": "DEPARTURE"
+        },
+        {
+          "variableName": "ATIS",
+          "text": "ATIS",
+          "voice": "INFORMATION"
         }
       ],
       "airportConditionDefinitions": [
@@ -2185,7 +2206,9 @@
           "ordinal": 4,
           "enabled": false
         }
-      ]
+      ],
+      "airportConditionsSeparator": ".\n",
+      "notamsSeparator": ".\n"
     },
     {
       "id": "95d86a0b-01e0-4430-99fe-15b8d9eb2e24",
@@ -2200,7 +2223,7 @@
       "atisFormat": {
         "observationTime": {
           "template": {
-            "text": "{time}Z",
+            "text": "{time}",
             "voice": "{time} ZULU {special}"
           }
         },
@@ -2212,25 +2235,25 @@
           },
           "standard": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd}"
             }
           },
           "standardGust": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd} GUSTS {wind_gust}"
             }
           },
           "variable": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd}"
             }
           },
           "variableGust": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd} GUSTS {wind_gust}"
             }
           },
@@ -2262,9 +2285,10 @@
           "includeVisibilitySuffix": true,
           "metersCutoff": 5000,
           "template": {
-            "text": "VIS {visibility}",
+            "text": "VIS {visibility}.",
             "voice": "VISIBILITY {visibility}"
-          }
+          },
+          "cavokText": "VIS CAVOK."
         },
         "runwayVisualRange": {
           "neutralTendency": "Neutral",
@@ -4023,9 +4047,9 @@
             "OVC"
           ],
           "convertToMetric": false,
-          "isAltitudeInHundreds": false,
+          "isAltitudeInHundreds": true,
           "undeterminedLayerAltitude": {
-            "text": "undetermined",
+            "text": "NOT AVBL",
             "voice": "undetermined"
           },
           "automaticCbDetection": {
@@ -4034,23 +4058,23 @@
           },
           "types": {
             "FEW": {
-              "text": "FEW{altitude}",
+              "text": "CLD FEW {altitude} FT",
               "voice": "few clouds at {altitude}"
             },
             "SCT": {
-              "text": "SCT{altitude}{convective}",
+              "text": "CLD SCT {altitude} FT{convective}",
               "voice": "{altitude} scattered {convective}"
             },
             "BKN": {
-              "text": "BKN{altitude}{convective}",
+              "text": "CLD BKN {altitude} FT{convective}",
               "voice": "{altitude} broken {convective}"
             },
             "OVC": {
-              "text": "OVC{altitude}{convective}",
+              "text": "CLD OVC {altitude} FT{convective}",
               "voice": "{altitude} overcast {convective}"
             },
             "VV": {
-              "text": "VV{altitude}",
+              "text": "VV {altitude}",
               "voice": "indefinite ceiling {altitude}"
             },
             "NSC": {
@@ -4075,7 +4099,7 @@
             "TCU": "towering cumulus"
           },
           "template": {
-            "text": "{clouds}",
+            "text": "{clouds}.",
             "voice": "{clouds}"
           }
         },
@@ -4083,7 +4107,7 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "T {temp}",
+            "text": "T {temp}.",
             "voice": "TEMPERATURE {temp}"
           }
         },
@@ -4091,19 +4115,19 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "DP {dewpoint}",
+            "text": "DP {dewpoint}.",
             "voice": "DEWPOINT {dewpoint}"
           }
         },
         "altimeter": {
           "pronounceDecimal": false,
           "template": {
-            "text": "QNH {altimeter|hpa} HPA",
+            "text": "QNH {altimeter|hpa} HPA.",
             "voice": "QNH {altimeter|hpa} HPA"
           }
         },
         "trend": {
-          "nosigText": "NOSIG",
+          "nosigText": "NOSIG.",
           "nosigVoice": "No Significant Changes",
           "becomingText": "BECMG",
           "becomingVoice": "Becoming",
@@ -4154,7 +4178,7 @@
           "id": "304d88c6-a89b-4631-bff2-55a779f60651",
           "ordinal": 1,
           "name": "12L | ILS APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4163,7 +4187,7 @@
           "id": "676092e4-2fea-4cc3-8027-d1ad5c6b7a31",
           "ordinal": 2,
           "name": "12L | RNP APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4172,7 +4196,7 @@
           "id": "bad8520e-1d21-495c-844f-f6f03d41175a",
           "ordinal": 3,
           "name": "12R | ILS APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4181,7 +4205,7 @@
           "id": "58e877aa-e4af-4322-82a8-b26af7b4f232",
           "ordinal": 4,
           "name": "12R | RNP APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4190,7 +4214,7 @@
           "id": "e040b6ad-b90b-4dbc-a81d-c46fae98c15c",
           "ordinal": 5,
           "name": "30L | ILS APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4199,7 +4223,7 @@
           "id": "fc1dddc8-1d1f-429e-bd35-713dabb810f7",
           "ordinal": 5,
           "name": "30L | RNP APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4208,7 +4232,7 @@
           "id": "af4fb151-c90b-470f-8238-e2412de8d5f9",
           "ordinal": 7,
           "name": "30R | ILS APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP ILS APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4217,7 +4241,7 @@
           "id": "123d4deb-4c56-40f9-b263-1eb789fe55ef",
           "ordinal": 8,
           "name": "30R | RNP APCH",
-          "template": "[FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nEXP RNP APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -4278,6 +4302,26 @@
           "variableName": "OPS",
           "text": "OPS",
           "voice": "OPERATIONS"
+        },
+        {
+          "variableName": "Z",
+          "text": "Z",
+          "voice": ""
+        },
+        {
+          "variableName": "ARR",
+          "text": "ARR",
+          "voice": "ARRIVAL"
+        },
+        {
+          "variableName": "DEP",
+          "text": "DEP",
+          "voice": "DEPARTURE"
+        },
+        {
+          "variableName": "ATIS",
+          "text": "ATIS",
+          "voice": "INFORMATION"
         }
       ],
       "airportConditionDefinitions": [
@@ -4292,48 +4336,53 @@
           "enabled": true
         },
         {
-          "text": "DXB VFR FREQ 126. 775.",
+          "text": "CAUTION POSSIBLE GLIDE SLOPE FLUC.",
           "ordinal": 3,
+          "enabled": true
+        },
+        {
+          "text": "DXB VFR FREQ 126. 775.",
+          "ordinal": 4,
           "enabled": false
         },
         {
           "text": "SQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.",
-          "ordinal": 4,
-          "enabled": true
-        },
-        {
-          "text": "MNM RWY OCCUPANCY REQUIRED.",
           "ordinal": 5,
           "enabled": true
         },
         {
-          "text": "LVO ENFORCED.",
+          "text": "MNM RWY OCCUPANCY REQUIRED.",
           "ordinal": 6,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "SINGLE RWY OPS.",
+          "text": "LVO ENFORCED.",
           "ordinal": 7,
           "enabled": false
         },
         {
-          "text": "SIMULTANEOUS RWY OPS IN USE.",
+          "text": "SINGLE RWY OPS.",
           "ordinal": 8,
           "enabled": false
         },
         {
-          "text": "TAILWINDS UP TO 10 KT REP.",
+          "text": "SIMULTANEOUS RWY OPS IN USE.",
           "ordinal": 9,
           "enabled": false
         },
         {
-          "text": "FOLLOW THE GREENS IN USE.",
+          "text": "TAILWINDS UP TO 10 KT REP.",
           "ordinal": 10,
           "enabled": false
         },
         {
-          "text": "CAUTION BIRD ACT IN THE VICINITY OF AERODROME.",
+          "text": "FOLLOW THE GREENS IN USE.",
           "ordinal": 11,
+          "enabled": false
+        },
+        {
+          "text": "CAUTION BIRD ACT IN THE VICINITY OF AERODROME.",
+          "ordinal": 12,
           "enabled": false
         }
       ],
@@ -4358,7 +4407,9 @@
           "ordinal": 4,
           "enabled": false
         }
-      ]
+      ],
+      "airportConditionsSeparator": ".\n",
+      "notamsSeparator": ".\n"
     },
     {
       "id": "74f59a36-0ce3-4282-9a48-480dc9dd2b67",
@@ -4373,7 +4424,7 @@
       "atisFormat": {
         "observationTime": {
           "template": {
-            "text": "{time}Z",
+            "text": "{time}",
             "voice": "{time} ZULU {special}"
           }
         },
@@ -4385,25 +4436,25 @@
           },
           "standard": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd}"
             }
           },
           "standardGust": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd} GUSTS {wind_gust}"
             }
           },
           "variable": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd}"
             }
           },
           "variableGust": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd} GUSTS {wind_gust}"
             }
           },
@@ -4435,9 +4486,10 @@
           "includeVisibilitySuffix": true,
           "metersCutoff": 5000,
           "template": {
-            "text": "VIS {visibility}",
+            "text": "VIS {visibility}.",
             "voice": "VISIBILITY {visibility}"
-          }
+          },
+          "cavokText": "VIS CAVOK."
         },
         "runwayVisualRange": {
           "neutralTendency": "Neutral",
@@ -6196,9 +6248,9 @@
             "OVC"
           ],
           "convertToMetric": false,
-          "isAltitudeInHundreds": false,
+          "isAltitudeInHundreds": true,
           "undeterminedLayerAltitude": {
-            "text": "undetermined",
+            "text": "NOT AVBL",
             "voice": "undetermined"
           },
           "automaticCbDetection": {
@@ -6207,23 +6259,23 @@
           },
           "types": {
             "FEW": {
-              "text": "FEW{altitude}",
+              "text": "CLD FEW {altitude} FT",
               "voice": "few clouds at {altitude}"
             },
             "SCT": {
-              "text": "SCT{altitude}{convective}",
+              "text": "CLD SCT {altitude} FT{convective}",
               "voice": "{altitude} scattered {convective}"
             },
             "BKN": {
-              "text": "BKN{altitude}{convective}",
+              "text": "CLD BKN {altitude} FT{convective}",
               "voice": "{altitude} broken {convective}"
             },
             "OVC": {
-              "text": "OVC{altitude}{convective}",
+              "text": "CLD OVC {altitude} FT{convective}",
               "voice": "{altitude} overcast {convective}"
             },
             "VV": {
-              "text": "VV{altitude}",
+              "text": "VV {altitude}",
               "voice": "indefinite ceiling {altitude}"
             },
             "NSC": {
@@ -6248,7 +6300,7 @@
             "TCU": "towering cumulus"
           },
           "template": {
-            "text": "{clouds}",
+            "text": "{clouds}.",
             "voice": "{clouds}"
           }
         },
@@ -6256,7 +6308,7 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "T {temp}",
+            "text": "T {temp}.",
             "voice": "TEMPERATURE {temp}"
           }
         },
@@ -6264,19 +6316,19 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "DP {dewpoint}",
+            "text": "DP {dewpoint}.",
             "voice": "DEWPOINT {dewpoint}"
           }
         },
         "altimeter": {
           "pronounceDecimal": false,
           "template": {
-            "text": "QNH {altimeter|hpa} HPA",
+            "text": "QNH {altimeter|hpa} HPA.",
             "voice": "QNH {altimeter|hpa} HPA"
           }
         },
         "trend": {
-          "nosigText": "NOSIG",
+          "nosigText": "NOSIG.",
           "nosigVoice": "No Significant Changes",
           "becomingText": "BECMG",
           "becomingVoice": "Becoming",
@@ -6327,7 +6379,7 @@
           "id": "f419058c-6def-4ada-9542-de994dfa3e1a",
           "ordinal": 1,
           "name": "12L | SRO | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6342,7 +6394,7 @@
           "id": "25b6b750-6cfd-4fa5-8c94-841359166aa1",
           "ordinal": 2,
           "name": "12L | SRO | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 LEFT.\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6357,7 +6409,7 @@
           "id": "21e13042-ddf5-4175-8195-8c736d45f9ae",
           "ordinal": 3,
           "name": "12R | SRO | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6372,7 +6424,7 @@
           "id": "3e2e50dc-cbb9-4932-b9de-d086a7248596",
           "ordinal": 3,
           "name": "12R | SRO | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 12 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6387,7 +6439,7 @@
           "id": "1050ee08-a304-4e5c-af69-2a24f37d7cb9",
           "ordinal": 5,
           "name": "DEP 12R | ARR 12L | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6402,7 +6454,7 @@
           "id": "d0add55f-03b2-4c65-a076-fd40e6240087",
           "ordinal": 6,
           "name": "DEP 12R | ARR 12L | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 12 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 12 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nPILOTS UNABLE TO ACCEPT K 3, K 4, K 5 AND M 7 FOR DEP MUST INFORM DELIVERY ON FST CTC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6417,7 +6469,7 @@
           "id": "f6199552-af40-4206-a41e-8f55279627ce",
           "ordinal": 7,
           "name": "30L | SRO | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6432,7 +6484,7 @@
           "id": "7d49b6f6-ba99-4f89-8586-75cdd8531a25",
           "ordinal": 8,
           "name": "30L | SRO | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 LEFT.\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6447,7 +6499,7 @@
           "id": "fbf6a231-57fe-43fb-87c7-5365aff58b89",
           "ordinal": 9,
           "name": "30R | SRO | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6462,7 +6514,7 @@
           "id": "5c25e310-827c-4f13-9a76-9fba8c5090f5",
           "ordinal": 10,
           "name": "30R | SRO | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 30 RIGHT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6477,7 +6529,7 @@
           "id": "67825f40-6b67-458e-9bec-c0ac4011d87c",
           "ordinal": 11,
           "name": "DEP 30R | ARR 30L | ILS APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\nCAUTION POSSIBLE GLIDE SLOPE FLUC.\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP ILS APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6492,7 +6544,7 @@
           "id": "0b21457f-f3da-412b-bcdc-67aa9b476e9d",
           "ordinal": 12,
           "name": "DEP 30R | ARR 30L | RNP APCH",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE].\r\nAT TIME [TIME].\r\nDEP RWY 30 RIGHT.\r\nEXP RNP APPROACH, ARR RWY 30 LEFT.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -6559,6 +6611,26 @@
           "variableName": "OPS",
           "text": "OPS",
           "voice": "OPERATIONS"
+        },
+        {
+          "variableName": "Z",
+          "text": "Z",
+          "voice": ""
+        },
+        {
+          "variableName": "ARR",
+          "text": "ARR",
+          "voice": "ARRIVAL"
+        },
+        {
+          "variableName": "DEP",
+          "text": "DEP",
+          "voice": "DEPARTURE"
+        },
+        {
+          "variableName": "ATIS",
+          "text": "ATIS",
+          "voice": "INFORMATION"
         }
       ],
       "airportConditionDefinitions": [
@@ -6588,58 +6660,63 @@
           "enabled": true
         },
         {
-          "text": "DXB VFR FREQ 126. 775.",
+          "text": "CAUTION POSSIBLE GLIDE SLOPE FLUC.",
           "ordinal": 6,
+          "enabled": true
+        },
+        {
+          "text": "DXB VFR FREQ 126. 775.",
+          "ordinal": 7,
           "enabled": false
         },
         {
           "text": "SQUAWK ASSIGNED TRANSPONDER CODE UNTIL ON STAND.",
-          "ordinal": 7,
-          "enabled": true
-        },
-        {
-          "text": "MNM RWY OCCUPANCY REQUIRED.",
           "ordinal": 8,
           "enabled": true
         },
         {
-          "text": "LVO ENFORCED.",
+          "text": "MNM RWY OCCUPANCY REQUIRED.",
           "ordinal": 9,
-          "enabled": false
+          "enabled": true
         },
         {
-          "text": "A-CDM IN USE.",
+          "text": "LVO ENFORCED.",
           "ordinal": 10,
           "enabled": false
         },
         {
-          "text": "FLOW CONTROL IN FORCE.",
+          "text": "A-CDM IN USE.",
           "ordinal": 11,
           "enabled": false
         },
         {
-          "text": "SINGLE RWY OPS.",
+          "text": "FLOW CONTROL IN FORCE.",
           "ordinal": 12,
           "enabled": false
         },
         {
-          "text": "SIMULTANEOUS RWY OPS IN USE.",
+          "text": "SINGLE RWY OPS.",
           "ordinal": 13,
           "enabled": false
         },
         {
-          "text": "TAILWINDS UP TO 10 KT REP.",
+          "text": "SIMULTANEOUS RWY OPS IN USE.",
           "ordinal": 14,
           "enabled": false
         },
         {
-          "text": "FOLLOW THE GREENS IN USE.",
+          "text": "TAILWINDS UP TO 10 KT REP.",
           "ordinal": 15,
           "enabled": false
         },
         {
-          "text": "CAUTION BIRD ACT IN THE VICINITY OF AERODROME.",
+          "text": "FOLLOW THE GREENS IN USE.",
           "ordinal": 16,
+          "enabled": false
+        },
+        {
+          "text": "CAUTION BIRD ACT IN THE VICINITY OF AERODROME.",
+          "ordinal": 17,
           "enabled": false
         }
       ],
@@ -6664,7 +6741,9 @@
           "ordinal": 4,
           "enabled": false
         }
-      ]
+      ],
+      "airportConditionsSeparator": ".\n",
+      "notamsSeparator": ".\n"
     },
     {
       "id": "74c82c31-309b-48a9-8ae3-48b1427870e9",
@@ -15367,7 +15446,7 @@
       "atisFormat": {
         "observationTime": {
           "template": {
-            "text": "{time}Z",
+            "text": "{time}",
             "voice": "{time} ZULU {special}"
           }
         },
@@ -15379,25 +15458,25 @@
           },
           "standard": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd}"
             }
           },
           "standardGust": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd} GUSTS {wind_gust}"
             }
           },
           "variable": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd}"
             }
           },
           "variableGust": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd} GUSTS {wind_gust}"
             }
           },
@@ -15429,9 +15508,10 @@
           "includeVisibilitySuffix": true,
           "metersCutoff": 5000,
           "template": {
-            "text": "VIS {visibility}",
+            "text": "VIS {visibility}.",
             "voice": "VISIBILITY {visibility}"
-          }
+          },
+          "cavokText": "VIS CAVOK."
         },
         "runwayVisualRange": {
           "neutralTendency": "Neutral",
@@ -17190,9 +17270,9 @@
             "OVC"
           ],
           "convertToMetric": false,
-          "isAltitudeInHundreds": false,
+          "isAltitudeInHundreds": true,
           "undeterminedLayerAltitude": {
-            "text": "undetermined",
+            "text": "NOT AVBL",
             "voice": "undetermined"
           },
           "automaticCbDetection": {
@@ -17201,23 +17281,23 @@
           },
           "types": {
             "FEW": {
-              "text": "FEW{altitude}",
+              "text": "CLD FEW {altitude} FT",
               "voice": "few clouds at {altitude}"
             },
             "SCT": {
-              "text": "SCT{altitude}{convective}",
+              "text": "CLD SCT {altitude} FT{convective}",
               "voice": "{altitude} scattered {convective}"
             },
             "BKN": {
-              "text": "BKN{altitude}{convective}",
+              "text": "CLD BKN {altitude} FT{convective}",
               "voice": "{altitude} broken {convective}"
             },
             "OVC": {
-              "text": "OVC{altitude}{convective}",
+              "text": "CLD OVC {altitude} FT{convective}",
               "voice": "{altitude} overcast {convective}"
             },
             "VV": {
-              "text": "VV{altitude}",
+              "text": "VV {altitude}",
               "voice": "indefinite ceiling {altitude}"
             },
             "NSC": {
@@ -17242,7 +17322,7 @@
             "TCU": "towering cumulus"
           },
           "template": {
-            "text": "{clouds}",
+            "text": "{clouds}.",
             "voice": "{clouds}"
           }
         },
@@ -17250,7 +17330,7 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "T {temp}",
+            "text": "T {temp}.",
             "voice": "TEMPERATURE {temp}"
           }
         },
@@ -17258,19 +17338,19 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "DP {dewpoint}",
+            "text": "DP {dewpoint}.",
             "voice": "DEWPOINT {dewpoint}"
           }
         },
         "altimeter": {
           "pronounceDecimal": false,
           "template": {
-            "text": "QNH {altimeter|hpa} HPA",
+            "text": "QNH {altimeter|hpa} HPA.",
             "voice": "QNH {altimeter|hpa}"
           }
         },
         "trend": {
-          "nosigText": "NOSIG",
+          "nosigText": "NOSIG.",
           "nosigVoice": "No Significant Changes",
           "becomingText": "BECMG",
           "becomingVoice": "Becoming",
@@ -17321,7 +17401,7 @@
           "id": "1491b3ef-977f-449a-a2e3-a4a9dfbd7ffa",
           "ordinal": 1,
           "name": "12/13 | ILS APCH | SRO",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 12.\r\nEXP ILS APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 12.\r\nEXP ILS APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -17330,7 +17410,7 @@
           "id": "af3d26f0-b537-4191-a926-c5d4a7f13dd3",
           "ordinal": 1,
           "name": "12/13 | RNP APCH | SRO",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 12.\r\nEXP RNP APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 12.\r\nEXP RNP APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -17339,7 +17419,7 @@
           "id": "e23c2c3b-cff0-45d6-b31e-f41eefebe426",
           "ordinal": 3,
           "name": "30/31 | ILS APCH | SRO",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 30.\r\nEXP ILS APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 30.\r\nEXP ILS APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -17348,7 +17428,7 @@
           "id": "f2318c7c-b034-4d28-b1ac-bb9aa11dda62",
           "ordinal": 4,
           "name": "30/31 | RNP APCH | SRO",
-          "template": "[FACILITY] DEP ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 30.\r\nEXP RNP APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 30.\r\nEXP RNP APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -17379,6 +17459,26 @@
           "variableName": "FLT",
           "text": "FLT",
           "voice": "FLIGHT"
+        },
+        {
+          "variableName": "Z",
+          "text": "Z",
+          "voice": ""
+        },
+        {
+          "variableName": "ARR",
+          "text": "ARR",
+          "voice": "ARRIVAL"
+        },
+        {
+          "variableName": "DEP",
+          "text": "DEP",
+          "voice": "DEPARTURE"
+        },
+        {
+          "variableName": "ATIS",
+          "text": "ATIS",
+          "voice": "INFORMATION"
         }
       ],
       "airportConditionDefinitions": [
@@ -17414,7 +17514,9 @@
           "ordinal": 1,
           "enabled": false
         }
-      ]
+      ],
+      "airportConditionsSeparator": ".\n",
+      "notamsSeparator": ".\n"
     },
     {
       "id": "ea3ddd39-8679-479f-bc61-b81f50994a7b",
@@ -27427,7 +27529,7 @@
       "atisFormat": {
         "observationTime": {
           "template": {
-            "text": "{time}Z",
+            "text": "{time}",
             "voice": "{time} ZULU {special}"
           }
         },
@@ -27439,25 +27541,25 @@
           },
           "standard": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd}"
             }
           },
           "standardGust": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd} GUSTS {wind_gust}"
             }
           },
           "variable": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd}"
             }
           },
           "variableGust": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd} GUSTS {wind_gust}"
             }
           },
@@ -27489,9 +27591,10 @@
           "includeVisibilitySuffix": true,
           "metersCutoff": 5000,
           "template": {
-            "text": "VIS {visibility}",
+            "text": "VIS {visibility}.",
             "voice": "VISIBILITY {visibility}"
-          }
+          },
+          "cavokText": "VIS CAVOK."
         },
         "runwayVisualRange": {
           "neutralTendency": "Neutral",
@@ -29250,9 +29353,9 @@
             "OVC"
           ],
           "convertToMetric": false,
-          "isAltitudeInHundreds": false,
+          "isAltitudeInHundreds": true,
           "undeterminedLayerAltitude": {
-            "text": "undetermined",
+            "text": "NOT AVBL",
             "voice": "undetermined"
           },
           "automaticCbDetection": {
@@ -29261,23 +29364,23 @@
           },
           "types": {
             "FEW": {
-              "text": "FEW{altitude}",
+              "text": "CLD FEW {altitude} FT",
               "voice": "few clouds at {altitude}"
             },
             "SCT": {
-              "text": "SCT{altitude}{convective}",
+              "text": "CLD SCT {altitude} FT{convective}",
               "voice": "{altitude} scattered {convective}"
             },
             "BKN": {
-              "text": "BKN{altitude}{convective}",
+              "text": "CLD BKN {altitude} FT{convective}",
               "voice": "{altitude} broken {convective}"
             },
             "OVC": {
-              "text": "OVC{altitude}{convective}",
+              "text": "CLD OVC {altitude} FT{convective}",
               "voice": "{altitude} overcast {convective}"
             },
             "VV": {
-              "text": "VV{altitude}",
+              "text": "VV {altitude}",
               "voice": "indefinite ceiling {altitude}"
             },
             "NSC": {
@@ -29302,7 +29405,7 @@
             "TCU": "towering cumulus"
           },
           "template": {
-            "text": "{clouds}",
+            "text": "{clouds}.",
             "voice": "{clouds}"
           }
         },
@@ -29310,7 +29413,7 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "T {temp}",
+            "text": "T {temp}.",
             "voice": "TEMPERATURE {temp}"
           }
         },
@@ -29318,19 +29421,19 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "DP {dewpoint}",
+            "text": "DP {dewpoint}.",
             "voice": "DEWPOINT {dewpoint}"
           }
         },
         "altimeter": {
           "pronounceDecimal": false,
           "template": {
-            "text": "QNH {altimeter|hpa} HPA",
+            "text": "QNH {altimeter|hpa} HPA.",
             "voice": "QNH {altimeter|hpa}"
           }
         },
         "trend": {
-          "nosigText": "NOSIG",
+          "nosigText": "NOSIG.",
           "nosigVoice": "No Significant Changes",
           "becomingText": "BECMG",
           "becomingVoice": "Becoming",
@@ -29380,7 +29483,7 @@
         {
           "id": "6b4f3b7a-ec60-44e1-90fd-9f2fd170f8d5",
           "name": "12/13 | SRO",
-          "template": "[FACILITY] DEP [ATIS_CODE] AT TIME [TIME].\r\nRWY 12.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP [ATIS_CODE] AT TIME [TIME].\r\nRWY 12.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -29388,7 +29491,7 @@
         {
           "id": "318d15db-b1f0-4246-a6f2-9dac9efbfe03",
           "name": "30/31 | SRO",
-          "template": "[FACILITY] DEP [ATIS_CODE] AT TIME [TIME].\r\nRWY 30.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] DEP ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] DEP [ATIS_CODE] AT TIME [TIME].\r\nRWY 30.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -29419,6 +29522,26 @@
           "variableName": "FLT",
           "text": "FLT",
           "voice": "FLIGHT"
+        },
+        {
+          "variableName": "Z",
+          "text": "Z",
+          "voice": ""
+        },
+        {
+          "variableName": "ARR",
+          "text": "ARR",
+          "voice": "ARRIVAL"
+        },
+        {
+          "variableName": "DEP",
+          "text": "DEP",
+          "voice": "DEPARTURE"
+        },
+        {
+          "variableName": "ATIS",
+          "text": "ATIS",
+          "voice": "INFORMATION"
         }
       ],
       "airportConditionDefinitions": [
@@ -29454,7 +29577,9 @@
           "ordinal": 1,
           "enabled": false
         }
-      ]
+      ],
+      "airportConditionsSeparator": ".\n",
+      "notamsSeparator": ".\n"
     },
     {
       "id": "95d17fcd-204e-4f5c-b9eb-0db36b81e0eb",
@@ -29469,7 +29594,7 @@
       "atisFormat": {
         "observationTime": {
           "template": {
-            "text": "{time}Z",
+            "text": "{time}",
             "voice": "{time} ZULU {special}"
           }
         },
@@ -29481,25 +29606,25 @@
           },
           "standard": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd}"
             }
           },
           "standardGust": {
             "template": {
-              "text": "WIND {wind_dir} DEG, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND {wind_dir} DEG, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND {wind_dir} AT {wind_spd} GUSTS {wind_gust}"
             }
           },
           "variable": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd}"
             }
           },
           "variableGust": {
             "template": {
-              "text": "WIND VRB, {wind_spd} KT, GUST {wind_gust} KT.",
+              "text": "WIND VRB, {wind_spd:#} KT, GUSTING TO {wind_gust:#} KT.",
               "voice": "WIND VARIABLE AT {wind_spd} GUSTS {wind_gust}"
             }
           },
@@ -29531,9 +29656,10 @@
           "includeVisibilitySuffix": true,
           "metersCutoff": 5000,
           "template": {
-            "text": "VIS {visibility}",
+            "text": "VIS {visibility}.",
             "voice": "VISIBILITY {visibility}"
-          }
+          },
+          "cavokText": "VIS CAVOK."
         },
         "runwayVisualRange": {
           "neutralTendency": "Neutral",
@@ -31292,9 +31418,9 @@
             "OVC"
           ],
           "convertToMetric": false,
-          "isAltitudeInHundreds": false,
+          "isAltitudeInHundreds": true,
           "undeterminedLayerAltitude": {
-            "text": "undetermined",
+            "text": "NOT AVBL",
             "voice": "undetermined"
           },
           "automaticCbDetection": {
@@ -31303,23 +31429,23 @@
           },
           "types": {
             "FEW": {
-              "text": "FEW{altitude}",
+              "text": "CLD FEW {altitude} FT",
               "voice": "few clouds at {altitude}"
             },
             "SCT": {
-              "text": "SCT{altitude}{convective}",
+              "text": "CLD SCT {altitude} FT{convective}",
               "voice": "{altitude} scattered {convective}"
             },
             "BKN": {
-              "text": "BKN{altitude}{convective}",
+              "text": "CLD BKN {altitude} FT{convective}",
               "voice": "{altitude} broken {convective}"
             },
             "OVC": {
-              "text": "OVC{altitude}{convective}",
+              "text": "CLD OVC {altitude} FT{convective}",
               "voice": "{altitude} overcast {convective}"
             },
             "VV": {
-              "text": "VV{altitude}",
+              "text": "VV {altitude}",
               "voice": "indefinite ceiling {altitude}"
             },
             "NSC": {
@@ -31344,7 +31470,7 @@
             "TCU": "towering cumulus"
           },
           "template": {
-            "text": "{clouds}",
+            "text": "{clouds}.",
             "voice": "{clouds}"
           }
         },
@@ -31352,7 +31478,7 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "T {temp}",
+            "text": "T {temp}.",
             "voice": "TEMPERATURE {temp}"
           }
         },
@@ -31360,19 +31486,19 @@
           "usePlusPrefix": false,
           "speakLeadingZero": false,
           "template": {
-            "text": "DP {dewpoint}",
+            "text": "DP {dewpoint}.",
             "voice": "DEWPOINT {dewpoint}"
           }
         },
         "altimeter": {
           "pronounceDecimal": false,
           "template": {
-            "text": "QNH {altimeter|hpa} HPA",
+            "text": "QNH {altimeter|hpa} HPA.",
             "voice": "QNH {altimeter|hpa} HPA"
           }
         },
         "trend": {
-          "nosigText": "NOSIG",
+          "nosigText": "NOSIG.",
           "nosigVoice": "No Significant Changes",
           "becomingText": "BECMG",
           "becomingVoice": "Becoming",
@@ -31422,7 +31548,7 @@
         {
           "id": "de947264-4403-444f-b0fa-0efb90b1d98f",
           "name": "12/13 | ILS APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 12.\r\nEXP ILS APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 12.\r\nEXP ILS APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -31430,7 +31556,7 @@
         {
           "id": "75c8abd8-ed53-470f-b95d-e0573cc7ffaa",
           "name": "12/13 | RNP APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 12.\r\nEXP RNP APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 12.\r\nEXP RNP APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -31438,7 +31564,7 @@
         {
           "id": "5d79503b-550e-41d9-b83a-9e52526bd1fe",
           "name": "30/31 | ILS APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 30.\r\nEXP ILS APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 30.\r\nEXP ILS APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -31446,7 +31572,7 @@
         {
           "id": "a12be167-7981-4cda-a0fd-593ebedaa95e",
           "name": "30/31 | RNP APCH | SRO",
-          "template": "[FACILITY] ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 30.\r\nEXP RNP APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
+          "template": "[FACILITY] ARR ATIS [ATIS_CODE]\r\n[TIME]Z [FACILITY] ARR [ATIS_CODE] AT TIME [TIME].\r\nRWY 30.\r\nEXP RNP APPROACHES.\r\nSFC [WIND]\r\n[VIS][RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP]\r\n[DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[ARPT_COND]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false
           }
@@ -31497,6 +31623,26 @@
           "variableName": "FLT",
           "text": "FLT",
           "voice": "FLIGHT"
+        },
+        {
+          "variableName": "Z",
+          "text": "Z",
+          "voice": ""
+        },
+        {
+          "variableName": "ARR",
+          "text": "ARR",
+          "voice": "ARRIVAL"
+        },
+        {
+          "variableName": "DEP",
+          "text": "DEP",
+          "voice": "DEPARTURE"
+        },
+        {
+          "variableName": "ATIS",
+          "text": "ATIS",
+          "voice": "INFORMATION"
         }
       ],
       "airportConditionDefinitions": [
@@ -31527,7 +31673,9 @@
           "ordinal": 1,
           "enabled": false
         }
-      ]
+      ],
+      "airportConditionsSeparator": ".\n",
+      "notamsSeparator": ".\n"
     }
   ],
   "version": 4
